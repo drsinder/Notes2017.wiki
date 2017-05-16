@@ -44,6 +44,8 @@ Notes 2017 uses two databases. Starter databases have been provided in the DBs2.
 
 Open the appsetting.json file. One line change the "DefaultConnection" and the "SQLFileConnection" connection strings as appropriate for the server you are using. Save the file.
 
+The Identity running the App pool for your web site must have read and write access to the databases.  Use SQL Server Management Studio to set this up.
+
 ### Create a login for yourself that will be the Admin
 
 If you have done every thing correctly so far you are ready to start the application and create the first login/account. This should be the email use set above as the "DefaultAdmin:Email". Click the Register link and enter the information requested. After you have registered you should receive an email with a link to click to confirm your email address. Click it and then login. Pour youself a cold one!
