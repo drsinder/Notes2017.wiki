@@ -26,12 +26,12 @@ If you would like to use two factor authentication sign-up for a Twilio account.
 
 In your appsetting.json file(s), in the DefautAdmin section set the various values as in the example below for sendgrid and twilio:
 
->  "DefaultAdmin": {
->                 "Email": "sinder@illinois.edu",
->                 "SendGridEmail": "sinder@illinois.edu",
->                 "SendGridEmailName": "Dale Sinder on behalf of Notes 2017",
->                 "SendGridApiKey": "from sendgrid",
->                 "TwilioName": "from twilio",
->                 "TwilioPassword": "from twilio",
->                 "TwilioNumber": "# from twilio"
->              },
+`     "DefaultAdmin": {`
+                    `"Email": "sinder@illinois.edu",`
+                    `"SendGridEmail": "sinder@illinois.edu",`
+                    `"SendGridEmailName": "Dale Sinder on behalf of Notes 2017",`
+                    `"SendGridApiKey": "from sendgrid",`
+                    `"TwilioName": "from twilio",`
+                    `"TwilioPassword": "from twilio",`
+                    `"TwilioNumber": "# from twilio"`
+                   `},`
