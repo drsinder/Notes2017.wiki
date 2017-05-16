@@ -69,11 +69,12 @@ NoteFiles are organized in threads or in traditional Notes lingo Note Strings. T
 Experiment with writing and reading notes and responses. In most important pages you can press F1 for keyboard short-cuts to perform actions. I metioned some of those in the previous paragraph. Or just click on the links.
 
 You and other users can Export an entire NoteFile as Html (with or without collapsing response panels), or as plain text. As an Admin you can Import the plain text files to another NoteFile even from another installation. Place the .txt file with the name of the notefile to be imported into into the "ImportFile" folder. Then use the Import link on the list of NoteFiles under "NoteFile Manager". It may take awhile; just be patient. I provided a file as an example for experiment: "recipes.txt" Just create NoteFile "recipes" and use Import.
-Telling people about your installation
+
+### Telling people about your installation
 
 When you are comfortable that things are working ok and you are familar with Notes 2017 you can tell others about your installtion and invite them to join.
 
-Please drop me an email and let me know you have an installation up or for questions
+Please drop me an email and let me know you have an installation up or for questions.
 
-Dale Sinder  sinder@illinois.edu
+### Dale Sinder  sinder@illinois.edu
 
