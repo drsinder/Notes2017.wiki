@@ -12,6 +12,9 @@
 1. Exploring
 1. Telling people about your installation
 
+**This is a good resource for setting your application up on IIS:**
+**[https://docs.microsoft.com/en-us/aspnet/core/publishing/iis](https://docs.microsoft.com/en-us/aspnet/core/publishing/iis)**
+
 ### Using https / SSL
 
 Since people will login with a password it is important that your installation is protected with a secure connection. The use of a Server Certificate and https is highly recommended. Talk to your web site administrator about this or consult with the help or FAQ from your hosting provider.
