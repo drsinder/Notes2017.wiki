@@ -55,6 +55,8 @@ If you have done every thing correctly so far you are ready to start the applica
 
 ### Creating NoteFiles
 
+**Note:  The provided starter databases contain these notesfile already.**
+
 You are almost there. The first order of business is to create some NoteFiles. Click on "NoteFile Manager" under the "Admin Options". There are traditionally three starting NoteFiles on every Notes 2017 installation.
 
 *     announce - "Notes Announcements" - the Admin make public announcements here
